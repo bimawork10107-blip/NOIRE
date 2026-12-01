@@ -1,0 +1,12 @@
+VIDEO HERO (beranda)
+====================
+Taruh video campaign Anda di folder ini dengan nama PERSIS:  campaign.mp4
+
+  - Format MP4 (H.264), 16:9 (1920x1080 atau 1280x720), tanpa suara pun tidak masalah.
+  - Ukuran disarankan di bawah 15 MB (kompres dengan HandBrake / CapCut / Clipchamp, 10-20 detik cukup).
+  - Video otomatis diputar, tanpa suara, berulang (loop), langsung di halaman utama:
+    TIDAK perlu membuka YouTube, dan berfungsi walau situs dibuka dari folder (file://).
+  - Tombol "Sound on" di hero menyalakan suaranya.
+
+Video asli Anda di YouTube bisa diunduh dari YouTube Studio -> Konten -> (titik tiga) -> Unduh.
+Tanpa file ini, hero memakai embed YouTube (hanya bekerja jika situs di-hosting/dibuka lewat http).

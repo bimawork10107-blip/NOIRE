@@ -1,0 +1,10 @@
+FOLDER bottoms/  —  kategori Bottoms (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  bottoms-01.jpg         <- BOTTOMS-01  Pleated Wool Trousers (Rp325.000; Classy)
+  bottoms-02.jpg         <- BOTTOMS-02  Baggy Wide Denim (Rp375.000; Y2K, Streetwear)
+  bottoms-03.jpg         <- BOTTOMS-03  Relaxed Cotton Chinos (Rp275.000; Casual)
+  bottoms-04.jpg         <- BOTTOMS-04  Wide Corduroy Pants (Rp275.000; Vintage)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.

@@ -1,0 +1,10 @@
+FOLDER watches/  —  kategori Watches (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  watches-01.jpg         <- WATCHES-01  Steel Chronograph Watch (Rp475.000; Classy)
+  watches-02.jpg         <- WATCHES-02  Slim Dial Watch (Rp375.000; Minimalist)
+  watches-03.jpg         <- WATCHES-03  Retro Digital Watch (Rp225.000; Y2K)
+  watches-04.jpg         <- WATCHES-04  Leather Strap Watch (Rp275.000; Vintage)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.

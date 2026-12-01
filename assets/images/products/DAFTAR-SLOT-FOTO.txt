@@ -1,0 +1,66 @@
+DAFTAR SLOT FOTO PRODUK — NOIRÉ
+==================================
+Total: 28 slot (7 kategori x 4 produk).
+
+STATUS: ke-28 slot sudah berisi foto (1200x1500 px, rasio 4:5, latar seragam #ECEAE5).
+Untuk mengganti foto, timpa file dengan nama yang sama. Spesifikasi yang disarankan: 1200x1500 px, rasio 4:5,
+produk di tengah dengan latar polos #ECEAE5.
+
+CARA PAKAI
+  1. Siapkan foto produk Anda sendiri (disarankan persegi 1:1, min. 800x800 px, latar putih/polos).
+  2. Ganti nama file PERSIS sesuai kolom "NAMA FILE" di bawah.
+  3. Taruh di folder kategori yang sesuai (kolom "FOLDER"). Selesai: tidak perlu mengubah kode.
+  Format .jpg / .jpeg / .png / .webp dikenali otomatis. Slot tanpa foto menampilkan placeholder.
+  Nama produk, harga, dan style bisa diubah kapan saja di  assets/products.js  (jangan ubah kode SLOT).
+
+[TOPS]  folder: assets/images/products/tops/
+  TOPS-01          tops-01.jpg            Knit Polo Shirt              Rp375.000   Old Money, Classy, Minimalist
+  TOPS-02          tops-02.jpg            Retro Graphic Tee            Rp175.000   Y2K
+  TOPS-03          tops-03.jpg            Boxy Heavyweight Hoodie      Rp325.000   Streetwear
+  TOPS-04          tops-04.jpg            Linen Button-Up Shirt        Rp225.000   Korean
+
+[BOTTOMS]  folder: assets/images/products/bottoms/
+  BOTTOMS-01       bottoms-01.jpg         Pleated Wool Trousers        Rp325.000   Classy
+  BOTTOMS-02       bottoms-02.jpg         Baggy Wide Denim             Rp375.000   Y2K, Streetwear
+  BOTTOMS-03       bottoms-03.jpg         Relaxed Cotton Chinos        Rp275.000   Casual
+  BOTTOMS-04       bottoms-04.jpg         Wide Corduroy Pants          Rp275.000   Vintage
+
+[JACKETS]  folder: assets/images/products/jackets/
+  JACKETS-01       jackets-01.jpg         Oversized Leather Jacket     Rp475.000   Streetwear
+  JACKETS-02       jackets-02.jpg         Varsity Jacket               Rp425.000   Vintage
+  JACKETS-03       jackets-03.jpg         Tailored Overcoat            Rp475.000   Old Money, Classy
+  JACKETS-04       jackets-04.jpg         Washed Denim Jacket          Rp325.000   Casual
+
+[SHOES]  folder: assets/images/products/shoes/
+  SHOES-01         shoes-01.jpg           Clean White Sneakers         Rp325.000   Minimalist
+  SHOES-02         shoes-02.jpg           Leather Derby Shoes          Rp475.000   Old Money
+  SHOES-03         shoes-03.jpg           Chunky Platform Sneakers     Rp425.000   Y2K
+  SHOES-04         shoes-04.jpg           Canvas Low-Top Sneakers      Rp225.000   Casual
+
+[BAGS]  folder: assets/images/products/bags/
+  BAGS-01          bags-01.jpg            Structured Leather Tote      Rp425.000   Old Money
+  BAGS-02          bags-02.jpg            Mini Sling Bag               Rp175.000   Streetwear
+  BAGS-03          bags-03.jpg            Canvas Crossbody Bag         Rp275.000   Korean
+  BAGS-04          bags-04.jpg            Slim Shoulder Bag            Rp325.000   Minimalist
+
+[WATCHES]  folder: assets/images/products/watches/
+  WATCHES-01       watches-01.jpg         Steel Chronograph Watch      Rp475.000   Classy
+  WATCHES-02       watches-02.jpg         Slim Dial Watch              Rp375.000   Minimalist
+  WATCHES-03       watches-03.jpg         Retro Digital Watch          Rp225.000   Y2K
+  WATCHES-04       watches-04.jpg         Leather Strap Watch          Rp275.000   Vintage
+
+[ACCESSORIES]  folder: assets/images/products/accessories/
+  ACCESSORIES-01   accessories-01.jpg     Washed Baseball Cap          Rp125.000   Casual
+  ACCESSORIES-02   accessories-02.jpg     Round Frame Sunglasses       Rp225.000   Korean
+  ACCESSORIES-03   accessories-03.jpg     Classic Leather Belt         Rp175.000   Vintage
+  ACCESSORIES-04   accessories-04.jpg     Ribbed Knit Beanie           Rp125.000   Korean
+
+[STYLE -> produk]  (satu produk bisa muncul di beberapa style)
+  Classy       TOPS-01, BOTTOMS-01, JACKETS-03, WATCHES-01
+  Y2K          TOPS-02, BOTTOMS-02, SHOES-03, WATCHES-03
+  Streetwear   TOPS-03, BOTTOMS-02, JACKETS-01, BAGS-02
+  Casual       BOTTOMS-03, JACKETS-04, SHOES-04, ACCESSORIES-01
+  Vintage      BOTTOMS-04, JACKETS-02, WATCHES-04, ACCESSORIES-03
+  Old Money    TOPS-01, JACKETS-03, SHOES-02, BAGS-01
+  Korean       TOPS-04, BAGS-03, ACCESSORIES-02, ACCESSORIES-04
+  Minimalist   TOPS-01, SHOES-01, BAGS-04, WATCHES-02

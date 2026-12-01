@@ -1,0 +1,10 @@
+FOLDER accessories/  —  kategori Accessories (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  accessories-01.jpg     <- ACCESSORIES-01  Washed Baseball Cap (Rp125.000; Casual)
+  accessories-02.jpg     <- ACCESSORIES-02  Round Frame Sunglasses (Rp225.000; Korean)
+  accessories-03.jpg     <- ACCESSORIES-03  Classic Leather Belt (Rp175.000; Vintage)
+  accessories-04.jpg     <- ACCESSORIES-04  Ribbed Knit Beanie (Rp125.000; Korean)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.
