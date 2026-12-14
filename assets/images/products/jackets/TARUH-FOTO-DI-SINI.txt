@@ -1,0 +1,10 @@
+FOLDER jackets/  —  kategori Jackets (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  jackets-01.jpg         <- JACKETS-01  Oversized Leather Jacket (Rp475.000; Streetwear)
+  jackets-02.jpg         <- JACKETS-02  Varsity Jacket (Rp425.000; Vintage)
+  jackets-03.jpg         <- JACKETS-03  Tailored Overcoat (Rp475.000; Old Money, Classy)
+  jackets-04.jpg         <- JACKETS-04  Washed Denim Jacket (Rp325.000; Casual)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.

@@ -57,3 +57,8 @@ CATATAN PENTING
 - Email toko: bimawork10107@gmail.com (STORE_EMAIL).
 - Form pesanan wajib: Name + Shipping address (wajib), Note (opsional) muncul sebelum WhatsApp terbuka.
 - Video hero: assets/video/campaign.mp4 (autoplay, muted, loop). Foto About Us: assets/images/about/about-us.jpg.
+
+--- UPDATE: Video & Customer Service ---
+* Video campaign (Home hero + About Us): assets/video/campaign.mp4 (poster: assets/images/hero-poster.jpg). Ganti file ini untuk mengganti video.
+* Halaman Contact Us sekarang formulir Customer Service (nama, email, order ID, subject, message) -> WhatsApp 0851-4842-2861.
+  Nomor layanan diatur di assets/config.js (CS_NUMBER, CS_DISPLAY). Nomor pesanan produk tetap WA_NUMBER.
