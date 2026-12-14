@@ -1,0 +1,10 @@
+FOLDER bags/  —  kategori Bags (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  bags-01.jpg            <- BAGS-01  Structured Leather Tote (Rp425.000; Old Money)
+  bags-02.jpg            <- BAGS-02  Mini Sling Bag (Rp175.000; Streetwear)
+  bags-03.jpg            <- BAGS-03  Canvas Crossbody Bag (Rp275.000; Korean)
+  bags-04.jpg            <- BAGS-04  Slim Shoulder Bag (Rp325.000; Minimalist)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.

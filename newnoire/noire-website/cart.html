@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopping Cart — NOIRÉ</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="cart">
+
+<div class="topbar"><div class="wrap"><span>ORDER EASILY VIA WHATSAPP · PRICES RP100.000 – RP500.000</span><span>Men's fashion marketplace &nbsp;|&nbsp; Buy · Sell · Get inspired</span></div></div>
+
+<header class="nav" id="nav"><div class="nav-in">
+  <button class="burger" data-act="menu" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <nav class="links" id="links">
+    <a href="index.html" data-nav="">Home</a>
+    <a href="shop.html" data-nav="shop">Shop</a>
+    <a href="collection.html" data-nav="collection">Collection</a>
+    <a href="about.html" data-nav="about">About Us</a>
+    <a href="contact.html" data-nav="contact">Contact</a>
+  </nav>
+  <a class="logo" href="index.html"><em data-brand>NOIRÉ</em><span data-tag>MEN'S DAILY OUTFIT</span></a>
+  <div class="right">
+    <button class="ib" data-act="search" aria-label="Search" id="sbtn"></button>
+    <a class="ib wa" id="wabtn" target="_blank" rel="noopener" aria-label="Chat WhatsApp"></a>
+    <a class="ib" href="wishlist.html" aria-label="Wishlist" id="wl"></a>
+    <a class="ib" href="cart.html" aria-label="Cart" id="ct"></a>
+    <a class="ib" href="profile.html" aria-label="Profile / Login" id="pf"></a>
+  </div>
+</div>
+<div class="sbar"><div class="wrap"><form class="sform"><input name="q" id="sin" placeholder="Search products, styles, or categories..." aria-label="Search products" autocomplete="off"><button class="btn sm">Search</button></form></div></div>
+</header>
+
+<main id="app"></main>
+
+<footer id="foot"></footer>
+<div id="toast" role="status"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/products.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
