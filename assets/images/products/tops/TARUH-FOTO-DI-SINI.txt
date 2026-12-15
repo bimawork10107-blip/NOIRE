@@ -1,0 +1,10 @@
+FOLDER tops/  —  kategori Tops (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  tops-01.jpg            <- TOPS-01  Knit Polo Shirt (Rp375.000; Old Money, Classy, Minimalist)
+  tops-02.jpg            <- TOPS-02  Retro Graphic Tee (Rp175.000; Y2K)
+  tops-03.jpg            <- TOPS-03  Boxy Heavyweight Hoodie (Rp325.000; Streetwear)
+  tops-04.jpg            <- TOPS-04  Linen Button-Up Shirt (Rp225.000; Korean)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.

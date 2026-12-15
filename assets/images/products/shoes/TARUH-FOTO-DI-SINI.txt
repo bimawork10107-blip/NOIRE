@@ -1,0 +1,10 @@
+FOLDER shoes/  —  kategori Shoes (4 slot)
+================================================
+Foto yang sudah terpasang di folder ini (ganti dengan nama file yang sama untuk memperbarui):
+
+  shoes-01.jpg           <- SHOES-01  Clean White Sneakers (Rp325.000; Minimalist)
+  shoes-02.jpg           <- SHOES-02  Leather Derby Shoes (Rp475.000; Old Money)
+  shoes-03.jpg           <- SHOES-03  Chunky Platform Sneakers (Rp425.000; Y2K)
+  shoes-04.jpg           <- SHOES-04  Canvas Low-Top Sneakers (Rp225.000; Casual)
+
+Format lain (.jpeg/.png/.webp) juga bisa. Hapus file ini kapan saja.
